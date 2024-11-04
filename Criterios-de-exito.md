@@ -10,3 +10,4 @@ Aplicación al proyecto: Realizar encuestas a usuarios, pruebas con grupos focal
 ## Integración y notificaciones en tiempo real
 Criterio: Los usuarios reciben notificaciones oportunas sobre sus pedidos y actualizaciones en tiempo real.
 Aplicación al proyecto: Usar Firebase Cloud Messaging (FCM) para implementar notificaciones en tiempo real y verificar que las notificaciones se reciban sin retraso.
+## 
